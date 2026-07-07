@@ -5,7 +5,7 @@ import Button from './Button'
 function NavBar() {
     return (
         <>
-            <nav className="py-7 bg-black ">
+            <nav className="py-7 backdrop-blur-md bg-[#ffffff10] absolute w-full">
                 <div className="container">
                     <div className="flex justify-between items-center">
                         <div>
